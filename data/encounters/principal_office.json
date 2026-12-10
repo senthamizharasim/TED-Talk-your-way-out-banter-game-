@@ -1,0 +1,130 @@
+{
+  "encounter_id": "principal_office",
+  "opponent_name": "Principal Bernard",
+  "portrait_prefix": "bernard",
+  "starting_anger": 65,
+  "max_anger": 100,
+  "start_node": "node_1",
+  "nodes": {
+    "node_1": {
+      "speaker_mood": "SUSPICIOUS",
+      "line": "Someone hijacked the Framingham High PA system during third period to broadcast farm animal noises. Care to explain, Theodore?",
+      "choices": [
+        {
+          "text": "Maybe the intercom is haunted by an old 4-H club cow.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -12,
+          "reaction": "Thirty years in education and that's the worst alibi I've heard.",
+          "reaction_mood": "SUSPICIOUS",
+          "next_node": "node_2_interrogation"
+        },
+        {
+          "text": "Sounds like that prank from Ferris Bueller's Day Off!",
+          "tactic": "POP_CULTURE",
+          "base_anger_delta": -16,
+          "reaction": "Don't compare me to Ed Rooney, young bear. Though that movie had style.",
+          "reaction_mood": "DISTRACTED",
+          "next_node": "node_2_nostalgia"
+        },
+        {
+          "text": "I confess, sir. Punish me to the fullest extent of the handbook.",
+          "tactic": "SINCERE",
+          "base_anger_delta": 20,
+          "reaction": "Reverse psychology doesn't work on a man with a lamination machine!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_2_interrogation"
+        }
+      ]
+    },
+    "node_2_interrogation": {
+      "speaker_mood": "RANTING",
+      "line": "The superintendent is visiting at noon! If I don't have a culprit in detention, my blood pressure is going through the ceiling!",
+      "choices": [
+        {
+          "text": "Detention ruins test scores—you'd be hurting your own metrics.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -16,
+          "reaction": "Hmm... the district board does obsess over standardized averages.",
+          "reaction_mood": "SUSPICIOUS",
+          "next_node": "node_3_verdict"
+        },
+        {
+          "text": "John was hyperventilating in the hall—he needs the nurse, not detention.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -14,
+          "reaction": "Bennett did look pale during algebra. Still, I have my eye on you.",
+          "reaction_mood": "SUSPICIOUS",
+          "next_node": "node_3_verdict"
+        },
+        {
+          "text": "Honestly, the school needed a good laugh today.",
+          "tactic": "SINCERE",
+          "base_anger_delta": 18,
+          "reaction": "A laugh?! I'm giving you and Bennett Saturday detention until June!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_3_verdict"
+        }
+      ]
+    },
+    "node_2_nostalgia": {
+      "speaker_mood": "DISTRACTED",
+      "line": "Back in '78, seniors put a Volkswagen Beetle on the gymnasium roof. Kids today lack proper respect for classic comedy.",
+      "choices": [
+        {
+          "text": "Exactly! An audio prank is practically community service.",
+          "tactic": "POP_CULTURE",
+          "base_anger_delta": -16,
+          "reaction": "Watch it, Theodore. Don't push your luck just because I'm reminiscing.",
+          "reaction_mood": "SOFTENED",
+          "next_node": "node_3_verdict"
+        },
+        {
+          "text": "John was actually trying to fix a feedback loop on the mic.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -15,
+          "reaction": "Well, tell him to leave the A/V closet to the janitors next time.",
+          "reaction_mood": "SOFTENED",
+          "next_node": "node_3_verdict"
+        },
+        {
+          "text": "We actually stole the idea from a morning radio shock jock.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": 16,
+          "reaction": "So you ARE admitting to tampering with school equipment!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_3_verdict"
+        }
+      ]
+    },
+    "node_3_verdict": {
+      "speaker_mood": "SUSPICIOUS",
+      "line": "The intercom chimes in ten seconds. Give me one final reason to dismiss you both back to fourth-period study hall.",
+      "choices": [
+        {
+          "text": "If we're in study hall, nobody's near the PA booth when the boss arrives.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -25,
+          "reaction": "Sound logic. Get to class—and stay fifty feet away from the main office.",
+          "reaction_mood": "SOFTENED",
+          "next_node": null
+        },
+        {
+          "text": "John will personally alphabetize your archived hall passes after school.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -22,
+          "reaction": "Three-thirty sharp. Both of you. Now vanish before I change my mind.",
+          "reaction_mood": "SOFTENED",
+          "next_node": null
+        },
+        {
+          "text": "Because deep down, sir, you know we're innocent angels.",
+          "tactic": "SINCERE",
+          "base_anger_delta": 35,
+          "reaction": "INNOCENT ANGELS?! FOUR WEEKS OF DETENTION! OUT!",
+          "reaction_mood": "RANTING",
+          "next_node": null
+        }
+      ]
+    }
+  }
+}

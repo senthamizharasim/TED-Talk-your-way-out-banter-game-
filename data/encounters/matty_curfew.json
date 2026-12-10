@@ -1,0 +1,130 @@
+{
+  "encounter_id": "matty_curfew",
+  "opponent_name": "Matty Bennett",
+  "portrait_prefix": "matty",
+  "starting_anger": 55,
+  "max_anger": 100,
+  "start_node": "node_1",
+  "nodes": {
+    "node_1": {
+      "speaker_mood": "SUSPICIOUS",
+      "line": "It's 1:30 in the morning, Ted. Why is the living room window wide open and why do you smell like cheap grape soda?",
+      "choices": [
+        {
+          "text": "I was airing out the house, Matty. Global warming. Big issue.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -10,
+          "reaction": "Don't give me that environmental crap, you're stuffed with polyester!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_2_heat"
+        },
+        {
+          "text": "John had a nightmare about Larry Bird's back giving out and needed air.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -14,
+          "reaction": "Wait... did Bird's back act up again? Let me check tomorrow's Globe.",
+          "reaction_mood": "DISTRACTED",
+          "next_node": "node_2_celtics"
+        },
+        {
+          "text": "I'm sorry, Matty. I'll never disrespect the rules of this house again.",
+          "tactic": "SINCERE",
+          "base_anger_delta": 18,
+          "reaction": "Oh, now you're polite? Who died? What did you break?!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_2_heat"
+        }
+      ]
+    },
+    "node_2_heat": {
+      "speaker_mood": "RANTING",
+      "line": "I work ten hours at the plant so you two freeloaders can turn my living room into a raccoon sanctuary?!",
+      "choices": [
+        {
+          "text": "Technically raccoons are nocturnal, so we're running a night shift.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -14,
+          "reaction": "I swear to God, Ted, one more smart remark and you're going in the dryer on high.",
+          "reaction_mood": "SUSPICIOUS",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "Look at the bright side—at least we aren't watching Cheers reruns again.",
+          "tactic": "POP_CULTURE",
+          "base_anger_delta": -15,
+          "reaction": "Hey! Norm Peterson is an American hero, watch your mouth!",
+          "reaction_mood": "DISTRACTED",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "You work so hard for us, Matty. We really appreciate your sacrifices.",
+          "tactic": "SINCERE",
+          "base_anger_delta": 15,
+          "reaction": "Save the Hallmark speech! You definitely dented the Buick!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_3_final"
+        }
+      ]
+    },
+    "node_2_celtics": {
+      "speaker_mood": "DISTRACTED",
+      "line": "If the Celtics blow the Eastern Conference this year, I'm moving to New Hampshire. Wait—why are you wearing sunglasses inside?",
+      "choices": [
+        {
+          "text": "John said bright kitchen lights ruin REM sleep. Doctor's orders.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -15,
+          "reaction": "Kids these days read one magazine and think they're Jonas Salk.",
+          "reaction_mood": "SOFTENED",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "I'm auditioning for a Corey Hart music video in the hallway.",
+          "tactic": "POP_CULTURE",
+          "base_anger_delta": -16,
+          "reaction": "Turn that garbage music down if you're gonna sing in the hall.",
+          "reaction_mood": "SOFTENED",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "Because the future is so bright, Matty. So bright.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": 10,
+          "reaction": "Your future is gonna be inside a trash bag if you don't go to bed!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_3_final"
+        }
+      ]
+    },
+    "node_3_final": {
+      "speaker_mood": "SUSPICIOUS",
+      "line": "Last chance before I wake Susan up to inspect the hallway. Give me one good reason to go back to sleep.",
+      "choices": [
+        {
+          "text": "If you wake Susan, she'll ask who ate the last piece of cherry pie.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -25,
+          "reaction": "...That pie was technically expired, Ted. Goodnight. Go to bed.",
+          "reaction_mood": "SOFTENED",
+          "next_node": null
+        },
+        {
+          "text": "John promised to mow the lawn before noon tomorrow if you let this slide.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -22,
+          "reaction": "Eight AM sharp. Tell him if the grass isn't cut, I'm pawning his Sega.",
+          "reaction_mood": "SOFTENED",
+          "next_node": null
+        },
+        {
+          "text": "Honesty is the best policy, Matty. Let's wake Susan and talk it out.",
+          "tactic": "SINCERE",
+          "base_anger_delta": 35,
+          "reaction": "SUSAN! GET DOWN HERE, THE BEAR LOST HIS MIND!",
+          "reaction_mood": "RANTING",
+          "next_node": null
+        }
+      ]
+    }
+  }
+}

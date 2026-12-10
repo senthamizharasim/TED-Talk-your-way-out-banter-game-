@@ -1,0 +1,130 @@
+{
+  "encounter_id": "blaire_coverup",
+  "opponent_name": "Blaire Bennett",
+  "portrait_prefix": "blaire",
+  "starting_anger": 60,
+  "max_anger": 100,
+  "start_node": "node_1",
+  "nodes": {
+    "node_1": {
+      "speaker_mood": "SUSPICIOUS",
+      "line": "Why is my sociology binder smelling like burnt popcorn, and why are three pages stuck together with grape jelly?",
+      "choices": [
+        {
+          "text": "Call it interactive mixed-media art. Very avant-garde.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -10,
+          "reaction": "You're a two-foot-tall stuffed animal, Ted, not Andy Warhol.",
+          "reaction_mood": "RANTING",
+          "next_node": "node_2_lecture"
+        },
+        {
+          "text": "I was researching Murphy Brown's take on college stress.",
+          "tactic": "POP_CULTURE",
+          "base_anger_delta": -15,
+          "reaction": "Wait... did you actually watch the season premiere last night?",
+          "reaction_mood": "DISTRACTED",
+          "next_node": "node_2_distracted"
+        },
+        {
+          "text": "Relax, Blaire, nobody reads sociology papers anyway.",
+          "tactic": "SINCERE",
+          "base_anger_delta": 18,
+          "reaction": "Excuse me?! That paper is forty percent of my midterm grade!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_2_lecture"
+        }
+      ]
+    },
+    "node_2_lecture": {
+      "speaker_mood": "RANTING",
+      "line": "I live in a house full of overgrown toddlers! Give me one reason why I shouldn't tell Matty you took his truck keys!",
+      "choices": [
+        {
+          "text": "If Matty gets mad, he'll lecture all of us until midnight.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": -16,
+          "reaction": "...Ugh. Hate to admit it, but I cannot survive another Matty rant tonight.",
+          "reaction_mood": "SOFTENED",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "John needed a ride to return a late Blockbuster tape!",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -12,
+          "reaction": "Of course John forgot the rewind fee again. Classic.",
+          "reaction_mood": "SUSPICIOUS",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "Tell him! Truth builds character in a dysfunctional family!",
+          "tactic": "SINCERE",
+          "base_anger_delta": 18,
+          "reaction": "Oh, you want character? Say hello to the trash compactor!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_3_final"
+        }
+      ]
+    },
+    "node_2_distracted": {
+      "speaker_mood": "DISTRACTED",
+      "line": "That episode actually had a surprisingly sharp critique of media bias. Hold on—are those my highlighters on the floor?",
+      "choices": [
+        {
+          "text": "John was color-coding his Sega Genesis cheat codes.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -15,
+          "reaction": "Tell my cousin if he dries out my yellow Sharpie, he's dead.",
+          "reaction_mood": "SOFTENED",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "We're re-enacting courtroom scenes from A Few Good Men.",
+          "tactic": "POP_CULTURE",
+          "base_anger_delta": -14,
+          "reaction": "You two couldn't handle the truth if it hit you in the face.",
+          "reaction_mood": "SOFTENED",
+          "next_node": "node_3_final"
+        },
+        {
+          "text": "Actually, I was drawing a mustache on your professor's photo.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": 15,
+          "reaction": "Give me that marker right now before I pull your stuffing out!",
+          "reaction_mood": "RANTING",
+          "next_node": "node_3_final"
+        }
+      ]
+    },
+    "node_3_final": {
+      "speaker_mood": "SOFTENED",
+      "line": "Fine. I'll retype the sticky pages before class tomorrow. What are you two going to do to make up for this?",
+      "choices": [
+        {
+          "text": "I'll proofread your intro and grab you iced coffee tomorrow.",
+          "tactic": "SINCERE",
+          "base_anger_delta": -24,
+          "reaction": "Large hazelnut, extra ice. Deal. Now get out of my room.",
+          "reaction_mood": "SOFTENED",
+          "next_node": null
+        },
+        {
+          "text": "John will do your dishes for a full week. I already volunteered him.",
+          "tactic": "BLAME_JOHN",
+          "base_anger_delta": -20,
+          "reaction": "Make it two weeks and we never speak of the jelly incident.",
+          "reaction_mood": "SOFTENED",
+          "next_node": null
+        },
+        {
+          "text": "Nothing, really. Consider it a free lesson in letting go.",
+          "tactic": "DEADPAN",
+          "base_anger_delta": 35,
+          "reaction": "MATTY! TED TOOK YOUR TRUCK KEYS!",
+          "reaction_mood": "RANTING",
+          "next_node": null
+        }
+      ]
+    }
+  }
+}
